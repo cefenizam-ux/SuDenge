@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SuDenge.Core/SuDenge.Core.csproj" />
+  <Project Path="SuDenge.Desktop/SuDenge.Desktop.csproj" />
+  <Project Path="SuDenge.Tests/SuDenge.Tests.csproj" />
+</Solution>
